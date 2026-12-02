@@ -1,0 +1,21 @@
+# DevEco Studio / Hvigor local output
+.idea/
+.hvigor/
+**/build/
+**/.preview/
+**/oh_modules/
+**/node_modules/
+local.properties
+*.hap
+*.hsp
+*.app
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+*.p7b
+*.cer
+*.log
+.DS_Store
+Thumbs.db
