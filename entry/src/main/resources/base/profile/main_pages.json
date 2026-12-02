@@ -1,0 +1,21 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Schedule",
+    "pages/Tasks",
+    "pages/TaskEdit",
+    "pages/Notes",
+    "pages/NoteEdit",
+    "pages/Expenses",
+    "pages/Grades",
+    "pages/Notices",
+    "pages/NoticeDetail",
+    "pages/Library",
+    "pages/LostFound",
+    "pages/CampusMap",
+    "pages/Contacts",
+    "pages/Profile",
+    "pages/Focus",
+    "pages/Gallery"
+  ]
+}
